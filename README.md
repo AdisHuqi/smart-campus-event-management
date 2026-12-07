@@ -1,15 +1,10 @@
-# Agile Project Plan – Smart Campus Event Management System
+![Illustration of a task moving across a sprint board](media/project-cover.gif)
 
----
+# Smart Campus Event Management
 
-## Project Overview
+A six-week Scrum case study for a university event platform. The plan follows event discovery, registration and reminders from the product backlog into six weekly sprints.
 
-This project applies **Agile principles and the Scrum framework** to plan and manage a software system using **GitHub Projects and a Kanban board**.  
-The goal of this assignment is to **demonstrate Agile iterative planning and daily workflow**, not to build or deploy a real system.
-
-An Agile project plan breaks down a large project into **small, time-boxed iterations called sprints**. The plan includes a **project goal**, a **product backlog**, and **sprint backlogs** for each iteration. Progress is visually managed using a **Kanban board**, allowing work items to move through defined workflow stages.
-
----
+[Explore the project issues](https://github.com/AdisHuqi/smart-campus-event-management/issues) · [View issue templates](.github/ISSUE_TEMPLATE)
 
 ## Project Scenario: Smart Campus Event Management System
 
